@@ -232,6 +232,7 @@ not medical diagnosis.
 | [docs/PROBE_PROTOCOL.md](docs/PROBE_PROTOCOL.md) | App-to-probe Wi-Fi and TCP protocol specification |
 | [firmware/esp32-probe/README.md](firmware/esp32-probe/README.md) | Probe hardware, pin map, build and flash |
 | [tools/probe-cli/README.md](tools/probe-cli/README.md) | Bench diagnostics and emulator |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Setup, checks to run before a pull request, AI-assisted development note |
 
 ## Licence
 
